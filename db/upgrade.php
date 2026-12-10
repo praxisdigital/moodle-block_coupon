@@ -586,25 +586,13 @@ function xmldb_block_coupon_upgrade($oldversion) {
         if (!$dbman->field_exists($table, $field)) {
             $dbman->add_field($table, $field);
         }
-        upgrade_block_savepoint(true, 2026121000, 'coupon');
-    }
 
-    if ($oldversion < 2026121001) {
-        $table = new xmldb_table('block_coupon');
         $field = new xmldb_field('handedouttolastmodified', XMLDB_TYPE_INTEGER, '10', null, null, null, null, 'handedoutto');
         if (!$dbman->field_exists($table, $field)) {
             $dbman->add_field($table, $field);
         }
-        upgrade_block_savepoint(true, 2026121001, 'coupon');
-    }
 
-    if ($oldversion < 2026121003) {
-        $table = new xmldb_table('block_coupon');
-        $field = new xmldb_field('hasbeenhandedout');
-        if ($dbman->field_exists($table, $field)) {
-            $dbman->drop_field($table, $field);
-        }
-        upgrade_block_savepoint(true, 2026121003, 'coupon');
+        upgrade_block_savepoint(true, 2026121000, 'coupon');
     }
 
     return true;
