@@ -1,3 +1,7 @@
+Version 4.4.4.9 (build 2026121100)
+** Fixed English language string typos, replaced the coupon request deletion placeholder with a confirmation question,
+   and corrected the salutation punctuation in the request acceptance email.
+
 Version 4.4.4.8 (build 2026121000)
 ** Under My coupons > Unused coupons, request users can record, change, or clear who they handed each coupon to.
    Hover over the edit pencil to see when the recipient was last changed. The download includes this time as a column.

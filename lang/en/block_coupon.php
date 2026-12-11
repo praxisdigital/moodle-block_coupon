@@ -108,13 +108,13 @@ $string['coupon:cleanup:info'] = 'Use this form to configure coupons to delete f
 $string['coupon:coursegrouping:heading'] = 'Configure course grouping';
 $string['coupon:deleted'] = 'Coupon has been deleted';
 $string['coupon:expirationmethod'] = 'Expiration method';
-$string['coupon:expirationmethod_help'] = 'Expiration method indicates how to apply expiuration for the generated coupons.<br/>
+$string['coupon:expirationmethod_help'] = 'Expiration method indicates how to apply expiration for the generated coupons.<br/>
 The following options are available:<ul>
 <li>None: the coupons do not expire</li>
 <li>Date: Set the expiry date</li>
-<li>Duration: coupons expire after the indicated amout of time (relative to the date of creation)</li>
+<li>Duration: coupons expire after the indicated amount of time (relative to the date of creation)</li>
 </ul>
-Please be aware expired coupons will be removed automatically when the expration date has passed.
+Please be aware expired coupons will be removed automatically when the expiration date has passed.
 No history or any archiving will be done (in other words: full delete without any possibility to get the removed entries restored).
 ';
 $string['coupon:expiresat'] = 'Coupons expire at';
@@ -142,14 +142,14 @@ $string['coupon:type'] = 'Type';
 $string['coupon:type:all'] = 'All';
 $string['coupon:type:cohort'] = 'Cohort enrolment';
 $string['coupon:type:course'] = 'Course enrolment';
-$string['coupon:type:coursegrouping'] = 'Coursegrouping enrolment';
+$string['coupon:type:coursegrouping'] = 'Course grouping enrolment';
 $string['coupon:type:enrolext'] = 'Enrolment extension';
 $string['coupon:used'] = 'Removal';
 $string['coupon:used:all'] = 'All coupons';
 $string['coupon:used:no'] = 'Unused coupons only';
 $string['coupon:used:yes'] = 'Used coupons only';
 $string['coupon:user:heading'] = 'User configuration for {$a->firstname} {$a->lastname}';
-$string['coupon:user:info'] = 'Use the form below to configure the options and accessible courses this use can request coupons for';
+$string['coupon:user:info'] = 'Use the form below to configure the options and accessible courses this user can request coupons for';
 $string['coupon:viewallreports'] = 'View Coupon reports (for all coupons)';
 $string['coupon:viewreports'] = 'View Coupon reports (for my owned coupons)';
 $string['coupon_mail_content'] = '<p>Dear {$a->fullname},</p>
@@ -171,7 +171,7 @@ Both you and the teacher can then decently prepare for the course.<br /><br />
 
 All course materials will be accessible for you, at the very latest 4 days before the course starts.
 It can always happen that the teacher requests extra materials to be added at a later time, for example
-after a physical session. If this happens, you will be abe to see this in the learning environment
+after a physical session. If this happens, you will be able to see this in the learning environment.
 During meetings you will not receive any printed lesson materials, we advise you to bring a laptop and/or tablet.<br /><br />
 
 The coupon code you require to enrol is: ##submission_code##<br/><br/>
@@ -180,8 +180,8 @@ This coupon is personal and unique, and gives access to the appropriate courses 
 Please read the instructions on the coupon carefully.<br /><br />
 
 If you have any questions regarding creating an account or find any other problems, you can contact the helpdesk.
-Information can be found on out Learning Environment.
-When nobody is available to answer your question, please leave your name, e-mailaddress and phonenumber behind and we will get back to you as
+Information can be found on our Learning Environment.
+When nobody is available to answer your question, please leave your name, email address and phone number behind and we will get back to you as
 soon as possible.<br /><br />
 
 We wish you good luck on the course.<br /><br />
@@ -202,7 +202,7 @@ Both you and the teacher can then decently prepare for the course.<br /><br />
 
 All course materials will be accessible for you, at the very latest 4 days before the course starts.
 It can always happen that the teacher requests extra materials to be added at a later time, for example
-after a physical session. If this happens, you will be abe to see this in the learning environment
+after a physical session. If this happens, you will be able to see this in the learning environment.
 During meetings you will not receive any printed lesson materials, we advise you to bring a laptop and/or tablet.<br /><br />
 
 The coupon code you require to enrol is: ##submission_code##<br/><br/>
@@ -212,7 +212,7 @@ Please read the instructions on the coupon carefully.<br /><br />
 
 If you have any questions regarding creating an account or find any other problems, you can contact the helpdesk.
 Information can be found on our Learning Environment.
-When nobody is available to answer your question, please leave your name, e-mailaddress and phonenumber behind and we will get back to you as
+When nobody is available to answer your question, please leave your name, email address and phone number behind and we will get back to you as
 soon as possible.<br /><br />
 
 We wish you good luck on the course.<br /><br />
@@ -222,7 +222,7 @@ With kind regards,<br /><br />
 ##site_name##';
 $string['coupon_mail_extend_content'] = 'Dear ##to_gender## ##to_name##,<br /><br />
 
-You have been enrolled for our training ##course_fullnames## and have been granted and extension.
+You have been enrolled for our training ##course_fullnames## and have been granted an extension.
 You already have access to our Online Learning Environment: ##site_name##.<br /><br />
 Your extension is ##extensionperiod##.<br /><br />
 
@@ -231,7 +231,7 @@ Please read the instructions on the coupon carefully.<br /><br />
 
 If you have any questions regarding any problems, you can contact the helpdesk.
 Information can be found on our Learning Environment.
-When nobody is available to answer your question, please leave your name, e-mailaddress and phonenumber behind and we will get back to you as
+When nobody is available to answer your question, please leave your name, email address and phone number behind and we will get back to you as
 soon as possible.<br /><br />
 
 With kind regards,<br /><br />
@@ -245,18 +245,18 @@ You can also choose to download your coupons directly by clicking {$a->downloadl
 $string['coupon_notification_subject'] = 'Coupons generated!';
 $string['coupon_recipients_desc'] = 'The following columns are required to be present in the uploaded CSV, regardless of order: E-mail, Gender, Name.<br/>
 For every given person in the CSV, a coupon is generated and emailed to the user.<br/>
-Please take note these coupons will be created a-synchronous by a background task; <i>not</i> instantly.
+Please note that these coupons will be created asynchronously by a background task, <i>not</i> instantly.
 This is because the process of generating coupons may be quite lengthy, especially for a large amount of users.';
 $string['coupons:cleaned'] = 'A total of {$a} coupons have been cleaned / removed';
 $string['coupons:deleted:partial'] = '{$a->r} of {$a->n} coupons were not removed due to them being linked to a person.';
-$string['coupons:deleted:success'] = 'Coupons succesfully removed';
+$string['coupons:deleted:success'] = 'Coupons successfully removed';
 $string['coupons_generated'] = '<p>Your coupon(s) have been generated.<br/>
 You should have received an e-mail containing the link to download the generated coupons.<br/>
 You can also choose to download your coupons directly by clicking {$a}.</p>';
-$string['coupons_generated_codes_only'] = '<p>Your couponcode(s) have been generated.<br/>
-Because you have opted to only generate the codes, you will not recieve an email<br/>
+$string['coupons_generated_codes_only'] = '<p>Your coupon code(s) have been generated.<br/>
+Because you have opted to only generate the codes, you will not receive an email.<br/>
 You can use the overview for (un)used coupons with a specific filter on the batch ID to download an overview of the generated codes.</p>';
-$string['coupons_ready_to_send'] = 'Your coupon(s) has/have been generated and will be send at the entered date.<br />
+$string['coupons_ready_to_send'] = 'Your coupon(s) has/have been generated and will be sent on the entered date.<br />
     You will receive a confirmation email message when all the coupons have been sent.';
 $string['coupons_sent'] = 'Your coupon(s) have been generated. Within several minutes you will receive an email with the Coupons in the attachments.';
 $string['course'] = 'course';
@@ -295,15 +295,15 @@ You have {accesstime} access to this module.<br/><br/>
 Please use the following coupon code to activate access<br/>
 {coupon_code}';
 $string['delete:coursegrouping:confirmmessage'] = 'I want to delete this course grouping';
-$string['delete:coursegrouping:header'] = 'Confirm deletion of coursegrouping';
-$string['delete:coursegrouping:successmsg'] = 'Coursegrouping successfully deleted';
+$string['delete:coursegrouping:header'] = 'Confirm deletion of course grouping';
+$string['delete:coursegrouping:successmsg'] = 'Course grouping successfully deleted';
 $string['delete:request:confirmmessage'] = 'I want to delete this request';
-$string['delete:request:description'] = 'todo: should be renderable/template based';
+$string['delete:request:description'] = 'Are you sure you want to delete this coupon request?';
 $string['delete:request:header'] = 'Delete my coupon request';
 $string['delete:request:title'] = 'Delete my coupon request';
 $string['delete:requestuser:confirmmessage'] = 'Yes, I want to delete this user';
 $string['delete:requestuser:description'] = 'This will delete ability to request coupons for user <b>{$a->firstname} {$a->lastname}</b>.<br/>
-The process is irreversable, but you can always re-configure this user by re-adding him or her to the allowed users.';
+The process is irreversible, but you can always re-configure this user by re-adding him or her to the allowed users.';
 $string['delete:requestuser:header'] = 'Delete coupon request user';
 $string['delete:requestuser:notfound'] = 'This coupon request user could not be found. The link may be out of date.';
 $string['deletecertpage'] = 'Delete page';
@@ -350,7 +350,7 @@ $string['element:text:templatevars'] = 'Define your text block below. You can us
 $string['elementheight'] = 'Height';
 $string['elementheight_help'] = 'Specify the height of the element. If \'0\' is allowed it is automatically calculated.';
 $string['elementname'] = 'Element name';
-$string['elementname_help'] = 'This will be the name used to identify this element when editing a certificate. Note: this will not displayed on the PDF.';
+$string['elementname_help'] = 'This will be the name used to identify this element when editing a certificate. Note: this will not be displayed on the PDF.';
 $string['elementplugins'] = 'Element plugins';
 $string['elements'] = 'Elements';
 $string['elements_help'] = 'This is the list of elements that will be displayed on the certificate.
@@ -362,12 +362,12 @@ $string['email:templatevars'] = 'Define your email contents below. You can use t
 $string['emailbody'] = 'Email body';
 $string['enrolperiod:extension'] = 'for the duration of {$a}';
 $string['enrolperiod:indefinite'] = '<i>Indefinite</i>';
-$string['err:batchid'] = 'Batch name already exists. Please choose another natch name or leave this fields empty';
+$string['err:batchid'] = 'Batch name already exists. Please choose another batch name or leave this field empty.';
 $string['err:bulkaction:typ:diff:msg'] = 'The bulk action cannot be completed due to the fact the selected coupons have different types.<br/>This happens when some of the selected coupons have course assignments, whereas some of the other coupons have cohort assignments.';
 $string['err:bulkaction:typ:diff:title'] = 'Can not complete bulk action';
 $string['err:choose:atleastone'] = 'Please select a course';
 $string['err:choose:maxamount'] = 'You\'re only allowed to choose {$a} course(s) in total';
-$string['err:codesize:left'] = 'Codesize error: for {$a->want} coupons of {$a->size} characters we have {$a->left} slots left (given the current character options)';
+$string['err:codesize:left'] = 'Code size error: for {$a->want} coupons of {$a->size} characters we have {$a->left} slots left (given the current character options)';
 $string['err:coupon:editcohorts:nclaimed'] = 'Cannot edit coupon cohorts: {$a->claimed} coupons have been claimed already.';
 $string['err:coupon:editcohorts:ntypes'] = 'Cannot edit coupon cohorts: your selection also contains coupons of the following types: {$a}.';
 $string['err:coupon:editcourses:nclaimed'] = 'Cannot edit coupon courses: {$a->claimed} coupons have been claimed already.';
@@ -398,21 +398,21 @@ $string['error:already-enrolled-in-courses'] = 'You have already been enrolled i
 $string['error:alternative_email_invalid'] = 'If you have checked \'use alternative email\' this field should contain a valid email address.';
 $string['error:alternative_email_required'] = 'If you have checked \'use alternative email\' this field is required.';
 $string['error:cohort-not-found'] = 'Cohort not found';
-$string['error:cohort_sync'] = 'An error occured while trying to synchronize the cohorts. Please contact support.';
-$string['error:coupon:generator'] = 'Errors occured in the generator:<br/>{$a}';
+$string['error:cohort_sync'] = 'An error occurred while trying to synchronize the cohorts. Please contact support.';
+$string['error:coupon:generator'] = 'Errors occurred in the generator:<br/>{$a}';
 $string['error:coupon_already_used'] = 'The coupon with this code has already been used.';
 $string['error:coupon_already_used_other'] = 'The coupon with this code has already been used by someone else.';
 $string['error:coupon_already_used_self'] = 'The coupon with this code has already been used by you.';
 $string['error:coupon_amount-recipients-both-set'] = 'Please specify a number of coupons to generate OR a csv list of recipients.';
 $string['error:coupon_amount-recipients-both-unset'] = 'Either this field or the field Recipients must be set.';
-$string['error:coupon_amount_too_high'] = 'Please enter an amonut between {$a->min} and {$a->max}.';
-$string['error:coupon_reserved'] = 'The coupon with this code has been reserved for an other user.';
-$string['error:course-coupons-not-copied'] = 'An error occured while trying to copy coupon-courses to the new coupon_courses table. Please contact support.';
+$string['error:coupon_amount_too_high'] = 'Please enter an amount between {$a->min} and {$a->max}.';
+$string['error:coupon_reserved'] = 'The coupon with this code has been reserved for another user.';
+$string['error:course-coupons-not-copied'] = 'An error occurred while trying to copy coupon-courses to the new coupon_courses table. Please contact support.';
 $string['error:course-not-found'] = 'The course could not be found.';
 $string['error:group-not-found'] = 'Group not found';
 $string['error:grouping-not-found'] = 'Grouping not found';
 $string['error:invalid_coupon_code'] = 'You have entered an invalid coupon code.';
-$string['error:invalid_email'] = 'Please enter a valid email adress.';
+$string['error:invalid_email'] = 'Please enter a valid email address.';
 $string['error:missing_cohort'] = 'The cohort(s) linked to this coupon does not exist anymore. Please contact support.';
 $string['error:missing_course'] = 'The course linked to this coupon does not exist anymore. Please contact support.';
 $string['error:missing_group'] = 'The group(s) linked to this coupon does not exist anymore. Please contact support.';
@@ -425,16 +425,16 @@ $string['error:no_coupons_submitted'] = 'None of your coupons have been used yet
 $string['error:nopermission'] = 'You have no permission to do this';
 $string['error:numeric_only'] = 'This field must be numeric.';
 $string['error:plugin_disabled'] = 'The cohort_sync plugin has been disabled. Please contact support.';
-$string['error:recipients-columns-missing'] = 'The file could not be validated. Are you sure you entered the right columns and seperator?<br/>
+$string['error:recipients-columns-missing'] = 'The file could not be validated. Are you sure you entered the right columns and separator?<br/>
 The following columns <i>must</i> be present in the first row with the name exactly as given: {$a}';
 $string['error:recipients-email-invalid'] = 'The email address {$a->email} is invalid. Please fix it in the csv file.';
 $string['error:recipients-empty'] = 'Please enter at least one user.';
 $string['error:recipients-extension'] = 'You can only upload .csv files.';
-$string['error:recipients-invalid'] = 'The file could not be validated. Are you sure you entered the right columns and seperator?';
+$string['error:recipients-invalid'] = 'The file could not be validated. Are you sure you entered the right columns and separator?';
 $string['error:recipients-max-exceeded'] = 'Your csv file has exceeded the maximum of 10.000 coupon users. Please limit it.';
 $string['error:required'] = 'This field is required.';
 $string['error:sessions-expired'] = 'Your session has been expired. Please try again.';
-$string['error:unable_to_enrol'] = 'An error occured while trying to enrol you in the new course. Please contact support.';
+$string['error:unable_to_enrol'] = 'An error occurred while trying to enrol you in the new course. Please contact support.';
 $string['error:validate-courses'] = 'Course validation errors:
 {$a}';
 $string['error:validate-groupings'] = 'Grouping validation errors:<br/>{$a}';
@@ -508,7 +508,7 @@ $string['heading:coursegroupingandvars'] = 'Select coupon variables, course grou
 $string['heading:coursegroups'] = 'Connect course groups to selected courses';
 $string['heading:csvForm'] = 'CSV settings';
 $string['heading:expiration_settings'] = 'Expiration settings';
-$string['heading:extendenrolment'] = 'Enrolment extention';
+$string['heading:extendenrolment'] = 'Enrolment extension';
 $string['heading:general_settings'] = 'Last settings';
 $string['heading:generatecoupons'] = 'Generate coupons';
 $string['heading:generatormethod'] = 'Select how you want to generate the coupons';
@@ -559,19 +559,19 @@ $string['label:buttonclass'] = 'Button/link class';
 $string['label:buttonclass_desc'] = 'Choose button class; this impacts the way links are displayed';
 $string['label:ccactivatesuspended'] = 'Re-activate suspended enrolments (course coupons only)?';
 $string['label:ccactivatesuspended_help'] = 'If a user tries to claim a coupon code and is already enrolled in a course with a <i>suspended</i> status, this setting (if true) will adjust the enrolment and re-activate it. It will also correct the enrolment start date and length if applicable. If this setting is off, suspended enrolments are left as is.';
-$string['label:ccupdateactiveenrolments'] = 'Update activate enrolments?';
-$string['label:ccupdateactiveenrolments_help'] = 'When enabled, existing enrolments will be updated (that is, the details of the enrolment such as start- and enddate will be updated if applicable)';
+$string['label:ccupdateactiveenrolments'] = 'Update active enrolments?';
+$string['label:ccupdateactiveenrolments_help'] = 'When enabled, existing enrolments will be updated (that is, the details of the enrolment such as start and end dates will be updated if applicable)';
 $string['label:claimworkflow'] = 'Coupon claiming workflow';
-$string['label:claimworkflow_help'] = 'This setting changes the way the process of claiming coupons. At the moment, this ONLY works for course type coupons. Defined workflows:<br/>{$a}';
+$string['label:claimworkflow_help'] = 'This setting changes how coupons are claimed. At the moment, this ONLY works for course type coupons. Defined workflows:<br/>{$a}';
 $string['label:cleanupage'] = 'Maximum age?';
 $string['label:cleanupage_help'] = 'Enter the maximum age of an unused coupon before it will be removed';
 $string['label:cohort'] = 'Cohort';
 $string['label:connected_courses'] = 'Connected course(s)';
 $string['label:coupon_amount'] = 'Amount of coupons';
-$string['label:coupon_amount_help'] = 'This is the the amount of coupons that will be generated. Please use this field OR the field recipients, not both.';
+$string['label:coupon_amount_help'] = 'This is the number of coupons that will be generated. Please use either this field or the Recipients field, not both.';
 $string['label:coupon_code'] = 'Coupon Code';
 $string['label:coupon_code_flags'] = 'Code generator flags';
-$string['label:coupon_code_flags_help'] = 'Choose the default characterset to use when generating coupon codes';
+$string['label:coupon_code_flags_help'] = 'Choose the default character set to use when generating coupon codes';
 $string['label:coupon_code_help'] = 'The coupon code is the unique code which is linked to each individual coupon. You can find this code on your coupon.';
 $string['label:coupon_code_length'] = 'Code length';
 $string['label:coupon_code_length_help'] = 'Amount of characters of the coupon code.';
@@ -583,7 +583,7 @@ $string['label:coupon_connect_course_help'] = 'Select all courses you wish to ad
 $string['label:coupon_courses'] = 'Course(s)';
 $string['label:coupon_courses_help'] = 'Select the courses your users will be enrolled in.';
 $string['label:coupon_email'] = 'Email address';
-$string['label:coupon_email_help'] = 'This is the email address the generated coupons will be send to.';
+$string['label:coupon_email_help'] = 'This is the email address the generated coupons will be sent to.';
 $string['label:coupon_groups'] = 'Add group(s)';
 $string['label:coupon_groups_help'] = 'Select the groups you wish your users to be enrolled in upon enrolment in the courses.';
 $string['label:coupon_recipients'] = 'Recipients';
@@ -602,7 +602,7 @@ $string['label:coursenameappendidnumber_help'] = 'If set, the idnumber of the co
 $string['label:courseshortname'] = 'Course short name(s)';
 $string['label:current_image'] = 'Current Coupon background';
 $string['label:date_send_coupons'] = 'Send date';
-$string['label:date_send_coupons_help'] = 'Date the coupons will be send to the recipient(s).';
+$string['label:date_send_coupons_help'] = 'Date the coupons will be sent to the recipient(s).';
 $string['label:defaultenrolmentperiod'] = 'Enrolment period default';
 $string['label:defaultenrolmentperiod_help'] = 'Set to 0 for unlimited enrolment';
 $string['label:defaultgeneratecodesonly'] = 'Default for "generate codes only"';
@@ -617,13 +617,13 @@ $string['label:displayregisterhelp'] = 'Display registration help text';
 $string['label:displayregisterhelp_help'] = 'Enable this option to display a registration help text to the non-registered end user.<br/>
 This will display a short explanation above the link in the block users can click to register a new account with a coupon code.';
 $string['label:email_body'] = 'Email message';
-$string['label:email_body_help'] = 'The email message that will be send to the recipients of the coupons.';
+$string['label:email_body_help'] = 'The email message that will be sent to the recipients of the coupons.';
 $string['label:enablecleanup'] = 'Enable cleaning up unused coupons?';
 $string['label:enablecleanup_help'] = 'Check this option to automatically clean (remove) unused coupons';
 $string['label:enableeditcohorts'] = 'Enable changing cohort coupons?';
-$string['label:enableeditcohorts_help'] = 'When enabled, cohort coupons that have been unused are allowed to be edited. This means the cohort references for these coupons can be changed.<br/><strong>Please be ware this is advanced behaviour and could lead to unexpected side effects, depending on how coupons are used.</strong>';
+$string['label:enableeditcohorts_help'] = 'When enabled, cohort coupons that have been unused are allowed to be edited. This means the cohort references for these coupons can be changed.<br/><strong>Please be aware that this is advanced behaviour and could lead to unexpected side effects, depending on how coupons are used.</strong>';
 $string['label:enableeditcourses'] = 'Enable changing course coupons?';
-$string['label:enableeditcourses_help'] = 'When enabled, course coupons that have been unused are allowed to be edited. This means the course references for these coupons can be changed.<br/><strong>Please be ware this is advanced behaviour and could lead to unexpected side effects, depending on how coupons are used.</strong>';
+$string['label:enableeditcourses_help'] = 'When enabled, course coupons that have been unused are allowed to be edited. This means the course references for these coupons can be changed.<br/><strong>Please be aware that this is advanced behaviour and could lead to unexpected side effects, depending on how coupons are used.</strong>';
 $string['label:enablemycouponsforru'] = 'Enable "my coupons"';
 $string['label:enablemycouponsforru_help'] = 'This setting enables/disables a table for request users where they can see the coupons along
 with their status (used/unused) and other info';
@@ -637,7 +637,7 @@ $string['label:enter_coupon_code'] = 'Please enter your coupon code here';
 $string['label:extendperiod'] = 'Enrolment extension period';
 $string['label:extendperiod:desc'] = 'Configure the optional extension period below. If <i>not</i> enabled or set to 0, enrolment will turn into indefinite enrolment';
 $string['label:extendusers:desc'] = 'Select one or more users below.<br/>
-You will only see users that have <i>manual</i> enrolment and have enddate set to their enrolments.';
+You will only see users with <i>manual</i> enrolments that have an end date.';
 $string['label:font'] = 'Font to use for PDF';
 $string['label:font_help'] = 'Select the font to use when generating the PDF. In most cases the default settings is sufficient.<br/>
 If you require special language support (cyrillic, arab, farsi, etc), you may want to select a different font.
@@ -651,7 +651,7 @@ $string['label:forcelogo'] = 'Forced logo';
 $string['label:forcelogo_help'] = 'Select the logo that will be forced on all coupons for this user';
 $string['label:forcerole'] = 'Forced role';
 $string['label:forcerole_help'] = 'Select the role that will be forced on all coupons for this user';
-$string['label:generate_pdfs'] = 'Generate seperate PDF\'s';
+$string['label:generate_pdfs'] = 'Generate separate PDFs';
 $string['label:generate_pdfs_help'] = 'You can select here if you want to receive your coupons in either a single file or each coupon in a separate PDF file.';
 $string['label:generatecodesonly'] = 'Generate codes only';
 $string['label:generatecodesonly_help'] = 'If you enable this option, only codes will be generated.<br/>
@@ -659,7 +659,7 @@ This means the complete mailing option and creating PDFs will be skipped!';
 $string['label:groupingselectactiveonly'] = 'Only active enrolments?';
 $string['label:groupingselectactiveonly_help'] = 'If not checked, all courses will be checked for enrolments, including active ones.<br/>
 This means that even inactive / expired enrolments will count towards the courses the user redeeming the coupon is enrolled in.<br/>
-All courses the redeeming person can select will be compensated for courses he or she is alreay enrolled in';
+All courses the redeeming person can select will be compensated for courses he or she is already enrolled in';
 $string['label:hidetabs'] = 'Tabs to hide';
 $string['label:hidetabs_help'] = 'Select the tabs you don\'t use and wish to hide from the interface.';
 $string['label:image'] = 'Coupon background';
@@ -684,13 +684,13 @@ Do note that when this is disabled, the e-mail for recipients of personal coupon
 If this template variable is missing and no PDF is sent along, the recipient would not know which coupon code to enter.
 ';
 $string['label:redirect_url'] = 'Redirect URL';
-$string['label:redirect_url_help'] = 'The destination users will be send to after entering their coupon code.';
+$string['label:redirect_url_help'] = 'The destination users will be sent to after entering their coupon code.';
 $string['label:renderqrcode'] = 'Use QR Code?';
 $string['label:renderqrcode_help'] = 'Enable or disable this option to include QR codes in the generated PDF.';
 $string['label:selected_cohort'] = 'Selected cohort(s)';
 $string['label:selected_courses'] = 'Selected courses';
 $string['label:selected_groups'] = 'Selected group(s)';
-$string['label:seperatepersonalcoupontab'] = 'Add seperate personalized coupon tab?';
+$string['label:seperatepersonalcoupontab'] = 'Add separate personalized coupon tab?';
 $string['label:seperatepersonalcoupontab_help'] = 'If enabled, this will include an extra tab specific to personalized coupons.<br/>
 Of course, the default used/unused coupon tabs will be available no matter what and personalized coupons <i>will</i> always be available on those tabs.<br/>
 Hence, this setting does not affect the used/unused coupons tabs.
@@ -720,7 +720,7 @@ $string['loadtemplate'] = 'Load template';
 $string['loadtemplatemsg'] = 'Are you sure you wish to load this template? This will remove any existing pages and elements for this certificate.';
 $string['logo:default'] = 'Default logo';
 $string['logo:none'] = 'Do not use a logo';
-$string['logomanager:desc'] = 'Use the logomanager below to manage the logos that can be used on the coupon PDFs.<br/>
+$string['logomanager:desc'] = 'Use the logo manager below to manage the logos that can be used on the coupon PDFs.<br/>
 Beware what type of images you upload!<br/>
 You <i>should</i> only be using 300 DPI images on A4 format (2480 x 3508 pixels).<br/>
 <i>Any</i> other image sizes will probably lead to unwanted side effects.
@@ -824,7 +824,7 @@ $string['report:heading:couponcode'] = 'Used code';
 $string['report:heading:coursename'] = 'Course name';
 $string['report:heading:coursetype'] = 'Course type';
 $string['report:heading:datecomplete'] = 'Date completed';
-$string['report:heading:datestart'] = 'Startdate';
+$string['report:heading:datestart'] = 'Start date';
 $string['report:heading:errormessage'] = 'Error';
 $string['report:heading:errortype'] = 'Type';
 $string['report:heading:grade'] = 'Grade';
@@ -841,7 +841,7 @@ $string['report:status_completed'] = 'Course completed';
 $string['report:status_not_started'] = 'Course not started yet';
 $string['report:status_started'] = 'Course started';
 $string['report:timeexpired'] = 'Expires';
-$string['request:accept:content'] = '<p>Dear {$a->fullname}</p>,
+$string['request:accept:content'] = '<p>Dear {$a->fullname},</p>
 <p>You are receiving this message because your requested coupons have been generated.<br/>
 The coupons are available for download on the e-learning environment.<br /><br />
 Please click {$a->downloadlink} to get your coupons</p>{$a->custommessage}
@@ -885,7 +885,7 @@ Reversion will mean we will undo the action where course {$a->fromname} ({$a->fr
 Please note the relevant modification record(s) will be removed as part of the process.
 </div>';
 $string['revertmod'] = 'Revert item modification.';
-$string['revertproc'] = 'Revert proces modification.';
+$string['revertproc'] = 'Revert process modification.';
 $string['rightmargin'] = 'Right margin';
 $string['rightmargin_help'] = 'This is the right margin of the PDF in mm.';
 $string['save'] = 'Save';
@@ -898,7 +898,7 @@ $string['searchcourses:desc'] = 'Courses will be searched by the following field
 $string['select:logo'] = 'Select template logo';
 $string['select:logo:desc'] = 'Select a template logo.<br/>This will only be used when a PDF will be generated for coupons.';
 $string['select:logo_help'] = 'Select a template logo.<br/>This will only be used when a PDF will be generated for coupons.';
-$string['separatepdfs'] = 'Generate seperate PDF\'s';
+$string['separatepdfs'] = 'Generate separate PDFs';
 $string['setprotection'] = 'Set protection';
 $string['setprotection_help'] = 'Choose the actions you wish to prevent users from performing on this certificate.';
 $string['showform-amount'] = 'I want to create an arbitrary amount of coupons';
@@ -908,13 +908,13 @@ $string['showposxy'] = 'Show position X and Y';
 $string['showposxy_desc'] = 'This will show the X and Y position when editing of an element, allowing the user to accurately specify the location.
 
 This isn\'t required if you plan on solely using the drag and drop interface for this purpose.';
-$string['signup:login'] = 'I already have an account and want to login';
+$string['signup:login'] = 'I already have an account and want to log in';
 $string['signup:success'] = 'You have signed up and will now be redirected to the login page.<br/>
 Please validate you have actually been granted access to the course after logging in.';
 $string['sourcecohort'] = 'From cohort';
 $string['sourcecourse'] = 'From course';
 $string['sourceitem'] = 'From item';
-$string['str:coursegroupings:add'] = 'Add coursegrouping';
+$string['str:coursegroupings:add'] = 'Add course grouping';
 $string['str:inputhelp'] = 'Use the input field below to gain access to courses if you received a coupon code';
 $string['str:mandatory'] = 'Mandatory';
 $string['str:optional'] = 'Optional';
@@ -971,9 +971,9 @@ $string['privacy:metadata:block_coupon:handedoutto'] = 'Who the coupon owner rec
 $string['th:claimedon'] = 'Claimed on';
 $string['th:cohorts'] = 'Cohort';
 $string['th:course'] = 'Course';
-$string['th:enrolperiod'] = 'Enrolperiod';
+$string['th:enrolperiod'] = 'Enrolment period';
 $string['th:for_user_email'] = 'Planned for';
-$string['th:fullname'] = 'Fullname';
+$string['th:fullname'] = 'Full name';
 $string['th:groups'] = 'Group(s)';
 $string['th:immediately'] = 'Immediately';
 $string['th:issend'] = 'Sent?';
@@ -995,7 +995,7 @@ $string['uploadimage'] = 'Upload image';
 $string['uploadimagedesc'] = 'This link will take you to a new screen where you will be able to upload images. Images uploaded using
 this method will be available throughout your site to all users who are able to create a certificate.';
 $string['url:api_docs'] = 'API Documentation';
-$string['url:couponsignup'] = 'Signup with a coupon code';
+$string['url:couponsignup'] = 'Sign up with a coupon code';
 $string['url:generate_coupons'] = 'Generate Coupon';
 $string['url:input_coupon'] = 'Input Coupon';
 $string['url:managelogos'] = 'Manage coupon images';
@@ -1006,10 +1006,10 @@ $string['userconfig:allowselectenrolperiod'] = 'Allow selection of enrolment per
 $string['userconfig:allowselectlogo'] = 'Allow selection of coupon logo';
 $string['userconfig:allowselectqr'] = 'Allow selection of QR code inclusion';
 $string['userconfig:allowselectrole'] = 'Allow selection of role';
-$string['userconfig:allowselectseperatepdf'] = 'Allow selection of ability to generate seperate PDFs';
+$string['userconfig:allowselectseperatepdf'] = 'Allow selection of ability to generate separate PDFs';
 $string['userconfig:default'] = 'Default setting';
 $string['userconfig:renderqrcode:default'] = 'Enable inclusion of QR code by default';
-$string['userconfig:seperatepdf:default'] = 'Enable generating seperate PDFs by default';
+$string['userconfig:seperatepdf:default'] = 'Enable generating separate PDFs by default';
 $string['userdateformat'] = 'User date format';
 $string['userlanguage'] = 'Use user preferences';
 $string['userlanguage_help'] = 'You can force the language of the template to override the user\'s language preferences.';
@@ -1042,7 +1042,7 @@ $string['view:generator:cohort:title'] = 'Generate cohort coupon(s)';
 $string['view:generator:course:heading'] = 'Generate course coupon(s)';
 $string['view:generator:course:title'] = 'Generate course coupon(s)';
 $string['view:generator:coursegroupings:heading'] = 'Generate coupons for course grouping(s)';
-$string['view:generator:coursegroupings:title'] = 'coursegrouping coupon generator';
+$string['view:generator:coursegroupings:title'] = 'Course grouping coupon generator';
 $string['view:index.php:title'] = 'Coupon generator';
 $string['view:input_coupon:heading'] = 'Input Coupon';
 $string['view:input_coupon:title'] = 'Input Coupon';
