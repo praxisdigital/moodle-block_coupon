@@ -37,6 +37,7 @@ $string['addcohortstoexisting'] = 'Sitegroepen toevoegen aan coupon? Indien niet
 $string['addcoursestoexisting'] = 'Cursussen toevoegen aan coupon? Indien niet aangevinkt worden alle cursussen eerst ontkoppeld.';
 $string['and'] = 'en';
 $string['batchidselect'] = 'Batch ID';
+$string['mybatchidselect'] = 'Mijn batch-ID';
 $string['blockname'] = 'Coupon';
 $string['button:continue'] = 'Doorgaan';
 $string['button:next'] = 'Volgende';
@@ -69,7 +70,7 @@ $string['cohort'] = 'cohort';
 $string['confirm_coupons_sent_body'] = '
 Hallo,<br /><br />
 
-Bij deze informeren wij u graag dat de coupons die u op {$a->timecreated} met batchnummer {$a->batchid} heeft gemaakt verzonden zijn.<br /><br />
+Alle coupons die u op {$a->timecreated} heeft aangemaakt, zijn verzonden.<br /><br />
 
 Met vriendelijke groet,<br /><br />
 
@@ -364,6 +365,9 @@ $string['label:coupon_code'] = 'Coupon Code';
 $string['label:coupon_code_help'] = 'De couponcode is de unieke code die aan iedere coupon is toegekend. U vindt deze code op uw coupon.';
 $string['label:coupon_code_length'] = 'Code length';
 $string['label:coupon_code_length_help'] = 'Aantal karakters van de Couponcode.';
+$string['label:courses_to_show_in_findcourses_dropdown'] = 'Cursussen die in de keuzelijst worden weergegeven';
+$string['label:courses_to_show_in_findcourses_dropdown_help'] = 'Voer de ID’s in van de cursussen die u in de keuzelijst wilt weergeven. Scheid meerdere ID’s met komma’s.<br><br>
+<b>Voorbeeld:</b> 123,2,1,5,45';
 $string['label:coupon_cohorts'] = 'Cohort(en)';
 $string['label:coupon_cohorts_help'] = 'Selecteer een of meer cohort(en) waarin gebruikers zullen worden toegewezen.';
 $string['label:coupon_connect_course'] = 'Cursus(sen) toevoegen';
@@ -622,6 +626,10 @@ $string['textsettings'] = 'Tekst instellingen';
 $string['textsettings_desc'] = 'Hier kun je teksten ingeven die door diverse pagina\'s binnen de coupon wizard worden gebruikt';
 $string['th:action'] = 'Actie(s)';
 $string['th:batchid'] = 'Batch';
+$string['th:handedoutto'] = 'Uitgereikt aan';
+$string['edithandoutlastchanged'] = 'Ontvanger bewerken — Laatst gewijzigd: {$a}';
+$string['th:handedouttolastmodified'] = 'Ontvanger laatst gewijzigd';
+$string['privacy:metadata:block_coupon:handedoutto'] = 'De ontvanger die de eigenaar bij het uitreiken van de coupon heeft opgegeven.';
 $string['th:claimedon'] = 'Geclaimed op';
 $string['th:cohorts'] = 'Cohort';
 $string['th:course'] = 'Cursus';

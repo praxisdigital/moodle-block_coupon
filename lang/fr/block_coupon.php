@@ -41,11 +41,11 @@ $string['cohort'] = 'cohorte';
 $string['confirm_coupons_sent_body'] = '
 Bonjour,<br /><br />
 
-Nous aimerions vous informer que tous les coupons créés par vous sur {$ a-> timecreated} ont été envoyés.<br /><br />
+Tous les coupons que vous avez créés le {$a->timecreated} ont été envoyés.<br /><br />
 
 Cordialement,<br /><br />
 
-Moodle administrator';
+L’administration de Moodle';
 $string['confirm_coupons_sent_subject'] = 'Tous les coupons ont été envoyés';
 $string['coupon:addinstance'] = 'Ajouter un nouveau bloc Coupon';
 $string['coupon:administration'] = 'Gérer le bloc Coupon';
@@ -56,14 +56,11 @@ $string['coupon:myaddinstance'] = 'Ajouter un nouveau bloc de coupon à ma page 
 $string['coupon:send:fail'] = 'Échec de l\'envoi du courrier électronique! Raison: {$a}';
 $string['coupon:viewallreports'] = 'Afficher les rapports sur les coupons (pour tous les coupons)';
 $string['coupon:viewreports'] = 'Afficher les rapports sur les coupons (pour mes coupons)';
-$string['coupon_mail_content'] = '
-Cher {$a->fullname},<br /><br />
-
-Vous recevez ce message car il y a eu de nouveaux coupons de générés. Les coupons ont été ajoutés dans la pièce jointe à ce message.<br /><br />
-
-Cordialement,<br /><br />
-
-{$a->signoff}';
+$string['coupon_mail_content'] = '<p>Bonjour {$a->fullname},</p>
+<p>De nouveaux coupons ont été générés. Vous pouvez les télécharger sur la plateforme de formation.<br /><br />
+Pour récupérer vos coupons, cliquez {$a->downloadlink}.</p>
+<p>Cordialement,<br /><br />
+{$a->signoff}</p>';
 $string['coupon_mail_csv_content'] = '
 Cher ##to_gender## ##to_name##,<br /><br />
 
@@ -167,8 +164,9 @@ $string['error:no_coupons_submitted'] = 'Aucun de vos coupons n\'a encore été 
 $string['error:nopermission'] = 'Vous n\'avez pas la permission de faire ceci';
 $string['error:numeric_only'] = 'Ce champ doit être numérique.';
 $string['error:plugin_disabled'] = 'Le plugin cohort_sync a été désactivé. Veuillez contacter le support.';
-$string['error:recipients-columns-missing'] = 'Impossible de valider le fichier. Êtes-vous sûr d\'avoir saisi les bonnes colonnes et le séparateur?';
-$string['error:recipients-email-invalid'] = 'L\'adresse e-mail {$ a-> email} n\'est pas valide. Veuillez le corriger dans le fichier csv.';
+$string['error:recipients-columns-missing'] = 'Le fichier n’a pas pu être validé. Vérifiez que vous avez utilisé le bon séparateur et les bonnes colonnes.<br/>
+Les colonnes suivantes doivent figurer sur la première ligne, avec les noms exacts indiqués : {$a}';
+$string['error:recipients-email-invalid'] = 'L’adresse e-mail {$a->email} n’est pas valide. Corrigez-la dans le fichier CSV.';
 $string['error:recipients-empty'] = 'Veuillez entrer au moins un utilisateur.';
 $string['error:recipients-extension'] = 'Vous ne pouvez télécharger que des fichiers .csv.';
 $string['error:recipients-invalid'] = 'Impossible de valider le fichier. Êtes-vous sûr d\'avoir saisi les colonnes et le séparateur?';
@@ -211,7 +209,6 @@ $string['label:coupon_amount_help'] = 'C\'est le nombre de coupons qui seront g�
 $string['label:coupon_code'] = 'Code Coupon ';
 $string['label:coupon_code_help'] = 'Le code coupon est le code unique qui est lié à chaque coupon individuel. Vous pouvez trouver ce code sur votre coupon.';
 $string['label:coupon_code_length'] = 'Longueur du code';
-$string['label:coupon_code_length_desc'] = 'Nombre de caractères du code promo.';
 $string['label:coupon_cohorts'] = 'Cohorte(s)';
 $string['label:coupon_cohorts_help'] = 'Sélectionnez la ou les cohortes auxquelles vos utilisateurs seront inscrits.';
 $string['label:coupon_connect_course'] = 'Ajouter un cours(s)';
@@ -372,7 +369,7 @@ $string['request:batchname:invalid'] = 'Un nom de lot ne peut contenir ni barre 
 $string['request:batchname:toolong'] = 'Le nom du lot doit comporter au maximum {$a} caractères.';
 $string['request:batchname:plaintext'] = 'Saisissez le nom du lot en texte brut.';
 $string['request:accept:batchname'] = 'Demande acceptée. Identifiant final du lot : {$a}';
-$string['request:accept:deliveryfailed'] = 'Les coupons du lot {$a} n’ont pas pu être envoyés. Réessayez dans Envois échoués.';
+$string['request:accept:deliveryfailed'] = 'Les coupons du lot {$a} n’ont pas pu être envoyés par e-mail. Vous pouvez réessayer dans Envois échoués.';
 $string['request:delivery:busy'] = 'Cette demande est déjà en cours de traitement. Réessayez après avoir actualisé la page.';
 $string['request:delivery:failedlist'] = 'Envois échoués';
 $string['request:delivery:notpending'] = 'Aucun envoi à relancer pour cette demande.';
@@ -383,5 +380,13 @@ $string['privacy:metadata:block_coupon_requests:deliverydata'] = 'Identifiants d
 $string['privacy:metadata:block_coupon_requests:batchname'] = 'Nom du lot saisi par le demandeur';
 $string['privacy:metadata:block_coupon_requests:clientref'] = 'Référence client d’origine';
 $string['privacy:metadata:block_coupon:batchid'] = 'Identifiant final du lot du coupon';
+$string['th:handedoutto'] = 'Remis à';
+$string['edithandoutlastchanged'] = 'Modifier le destinataire — Dernière modification : {$a}';
+$string['th:handedouttolastmodified'] = 'Dernière modification du destinataire';
+$string['privacy:metadata:block_coupon:handedoutto'] = 'Destinataire indiqué par le propriétaire lors de la remise du coupon.';
 $string['delete:requestuser:notfound'] = 'Cet utilisateur autorisé à demander des coupons est introuvable. Le lien est peut-être obsolète.';
 $string['th:displaybatchname'] = 'Nom du lot';
+$string['mybatchidselect'] = 'Mon identifiant de lot';
+$string['label:courses_to_show_in_findcourses_dropdown'] = 'Cours à afficher dans la liste déroulante';
+$string['label:courses_to_show_in_findcourses_dropdown_help'] = 'Saisissez les identifiants des cours à afficher dans la liste déroulante. Séparez les identifiants par des virgules.<br><br>
+<b>Exemple :</b> 123,2,1,5,45';
